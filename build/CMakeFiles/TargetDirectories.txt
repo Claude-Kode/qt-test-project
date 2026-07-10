@@ -1,0 +1,9 @@
+C:/Code/QT-Projects/test-1/build/CMakeFiles/test-1.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/edit_cache.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/rebuild_cache.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/list_install_components.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/install.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/install/local.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/install/strip.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/test-1_autogen_timestamp_deps.dir
+C:/Code/QT-Projects/test-1/build/CMakeFiles/test-1_autogen.dir

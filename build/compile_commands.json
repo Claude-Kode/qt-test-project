@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Code/QT-Projects/test-1/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Code/QT-Projects/test-1/build/test-1_autogen/include -isystem C:/Qt/6.10.1/mingw_64/include/QtCore -isystem C:/Qt/6.10.1/mingw_64/include -isystem C:/Qt/6.10.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.10.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.10.1/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\test-1.dir\\test-1_autogen\\mocs_compilation.cpp.obj -c C:\\Code\\QT-Projects\\test-1\\build\\test-1_autogen\\mocs_compilation.cpp",
+  "file": "C:\\Code\\QT-Projects\\test-1\\build\\test-1_autogen\\mocs_compilation.cpp",
+  "output": "CMakeFiles\\test-1.dir\\test-1_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Code/QT-Projects/test-1/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Code/QT-Projects/test-1/build/test-1_autogen/include -isystem C:/Qt/6.10.1/mingw_64/include/QtCore -isystem C:/Qt/6.10.1/mingw_64/include -isystem C:/Qt/6.10.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.10.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.10.1/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\test-1.dir\\main.cpp.obj -c C:\\Code\\QT-Projects\\test-1\\main.cpp",
+  "file": "C:\\Code\\QT-Projects\\test-1\\main.cpp",
+  "output": "CMakeFiles\\test-1.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/Code/QT-Projects/test-1/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Code/QT-Projects/test-1/build/test-1_autogen/include -isystem C:/Qt/6.10.1/mingw_64/include/QtCore -isystem C:/Qt/6.10.1/mingw_64/include -isystem C:/Qt/6.10.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.10.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.10.1/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\test-1.dir\\mainwindow.cpp.obj -c C:\\Code\\QT-Projects\\test-1\\mainwindow.cpp",
+  "file": "C:\\Code\\QT-Projects\\test-1\\mainwindow.cpp",
+  "output": "CMakeFiles\\test-1.dir\\mainwindow.cpp.obj"
+}
+]
